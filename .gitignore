@@ -1,0 +1,63 @@
+# =========================
+# Python (Backend)
+# =========================
+
+# Virtual Environment
+backend/venv/
+
+# Environment Variables
+backend/.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest
+.pytest_cache/
+
+# MyPy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# =========================
+# React (Frontend)
+# =========================
+
+# Node Modules
+frontend/node_modules/
+
+# Production Build
+frontend/dist/
+
+# Vite Cache
+frontend/.vite/
+
+# =========================
+# VS Code
+# =========================
+
+.vscode/
+
+# =========================
+# Operating System Files
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# Git
+# =========================
+
+*.swp
+*.swo
