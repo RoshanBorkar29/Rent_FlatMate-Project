@@ -61,3 +61,7 @@ Thumbs.db
 
 *.swp
 *.swo
+# Backend accidental node modules
+backend/node_modules/
+backend/package-lock.json
+backend/package.json
